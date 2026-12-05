@@ -1,0 +1,89 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://www.agorapulse.com/pricing/
+sources:
+- https://www.agorapulse.com/pricing/
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T120612
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: per-seat
+delivery:
+  delivery: managed
+  method: page
+  read: '2026-10-28'
+  managed_tier: Standard
+published: true
+note: Monthly/annual toggle shows two prices per tier (e.g. $79 annual vs $99 monthly); first figure captured.
+  Add-ons (Advanced Listening, Advocacy, Competitive Benchmarking, X Lite/Plus) are 'Book a demo'/'Contact
+  us'.
+plan_count: 4
+currency: USD
+plans:
+- name: Standard
+  price_text: $79
+  price: 79
+  currency: USD
+  period: month
+  unit: per user
+  included_quota: 10 social profiles; 6 months data retention
+  overage: extra profiles for $10 $15 /month each
+- name: Professional
+  price_text: $119
+  price: 119
+  currency: USD
+  period: month
+  unit: per user
+  included_quota: 10 social profiles; 12 months data retention
+- name: Advanced
+  price_text: $149
+  price: 149
+  currency: USD
+  period: month
+  unit: per user
+  included_quota: 10 social profiles; 24 months data retention
+- name: Custom
+  price_text: Tailored Pricing
+  period: none
+  included_quota: Unlimited social profiles, SSO, API
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - seat
+  units:
+  - seat
+  plans:
+  - name: Standard
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Professional
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Advanced
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Custom
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - none
